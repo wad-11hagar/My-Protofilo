@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Alsadig | Portfolio</title>
+
+  <style>
+    /* --- GLOBAL STYLES --- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0f172a;
+      color: #f1f5f9;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1e293b;
+      padding: 20px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      color: #38bdf8;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #38bdf8;
+      margin-bottom: 15px;
+    }
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      background-color: #1e293b;
+      padding: 10px 20px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #1e293b;
+      color: #94a3b8;
+      margin-top: 40px;
+    }
+
+    .contact a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    /* Button Scroll */
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #38bdf8;
+      color: #0f172a;
+      border: none;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      font-size: 22px;
+      cursor: pointer;
+      display: none;
+    }
+
+    #scrollTopBtn:hover {
+      background: #0ea5e9;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mohamed Alsadig</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi! I’m <strong>Mohamed Alsadig</strong> — a passionate IT student and tech enthusiast
+      who loves building creative and practical digital solutions. I specialize in
+      IoT systems, mobile app development, and modern web design.
+    </p>
+    <p>
+      I enjoy exploring new technologies, learning how systems work, and creating
+      useful tools that make life easier and smarter.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="skill">Web Development</div>
+      <div class="skill">Mobile Apps</div>
+      <div class="skill">IoT Systems</div>
+      <div class="skill">Database Design</div>
+      <div class="skill">Cybersecurity Basics</div>
+      <div class="skill">Creative Problem Solving</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p>Here are some highlights of my work:</p>
+    <ul>
+      <li><strong>IoT Security System:</strong> A prototype that alerts homeowners when an intruder is detected.</li>
+      <li><strong>Mobile Score Tracker:</strong> A Tkinter-based app for managing tournament scores.</li>
+      <li><strong>Personal Website:</strong> The very page you’re reading — built with HTML, CSS, and JavaScript.</li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Feel free to reach out or connect with me online:</p>
+    <p>
+      📧 Email: <a href="mailto:mohamed.alsadig@example.com">mohamed.alsadig@example.com</a><br />
+      💼 GitHub: <a href="https://github.com/mohamedalsadig" target="_blank">github.com/mohamedalsadig</a><br />
+      🌐 LinkedIn: <a href="https://linkedin.com/in/mohamedalsadig" target="_blank">linkedin.com/in/mohamedalsadig</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Mohamed Alsadig | All Rights Reserved</p>
+  </footer>
+
+  <button id="scrollTopBtn">↑</button>
+
+  <script>
+    const scrollBtn = document.getElementById("scrollTopBtn");
+    window.onscroll = () => {
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        scrollBtn.style.display = "block";
+      } else {
+        scrollBtn.style.display = "none";
+      }
+    };
+    scrollBtn.onclick = () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    };
+  </script>
+
+</body>
+</html>
